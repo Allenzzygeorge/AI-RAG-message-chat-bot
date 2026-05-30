@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.pyc
+*.sqlite
+dist/
+build/
+htmlcov/
+.coverage
+uploads/
+minio-data/
+postgres-data/
+redis-data/
